@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 — 2027-01-01
+
+### Changed
+
+- Updated the license year to 2027
+
 ## 0.1.2 — 2026-09-13
 
 ### Changed
